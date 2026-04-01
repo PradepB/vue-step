@@ -39,3 +39,6 @@ src/
 * Handles step navigation
 * Injects content into `Step` via slots
 ---
+### Sample out
+<img width="569" height="561" alt="image" src="https://github.com/user-attachments/assets/520a7941-56d5-483d-9513-dbf0565c5bc0" />
+
