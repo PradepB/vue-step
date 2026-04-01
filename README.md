@@ -1,20 +1,20 @@
-# 🚀 Vue Flow Stepper Component
+# Vue Flow Stepper Component
 
 A reusable **vertical stepper component** built with Vue 3 + TypeScript.
 It supports **active steps, completed states, and dynamic content using slots**.
 
 ---
 
-## ✨ Features
+## Features
 
-* ✅ Vertical step flow UI
-* ✅ Active step highlighting
-* ✅ Dynamic content via slots
-* ✅ Clean and reusable architecture
-* ✅ TypeScript support
+*  Vertical step flow UI
+*  Active step highlighting
+*  Dynamic content via slots
+*  Clean and reusable architecture
+*  TypeScript support
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 src/
@@ -25,15 +25,15 @@ src/
 
 ---
 
-## 🧠 Architecture
+## Architecture
 
-### 🔹 Step.vue
+### Step.vue
 
 * Pure UI component
 * Receives props like `title`, `isActive`, `isCompleted`
 * Uses **slots** to render dynamic content
 
-### 🔹 Stepper.vue
+### Stepper.vue
 
 * Manages state (`activeStepId`)
 * Handles step navigation
