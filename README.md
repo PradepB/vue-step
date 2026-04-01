@@ -1,5 +1,41 @@
-# Vue 3 + TypeScript + Vite
+# 🚀 Vue Flow Stepper Component
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A reusable **vertical stepper component** built with Vue 3 + TypeScript.
+It supports **active steps, completed states, and dynamic content using slots**.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+---
+
+## ✨ Features
+
+* ✅ Vertical step flow UI
+* ✅ Active step highlighting
+* ✅ Dynamic content via slots
+* ✅ Clean and reusable architecture
+* ✅ TypeScript support
+---
+
+## 📂 Project Structure
+
+```
+src/
+ ├── components/
+ │    ├── Step.vue      # Presentational step component
+ │    ├── Stepper.vue   # Parent controller component
+```
+
+---
+
+## 🧠 Architecture
+
+### 🔹 Step.vue
+
+* Pure UI component
+* Receives props like `title`, `isActive`, `isCompleted`
+* Uses **slots** to render dynamic content
+
+### 🔹 Stepper.vue
+
+* Manages state (`activeStepId`)
+* Handles step navigation
+* Injects content into `Step` via slots
+---
