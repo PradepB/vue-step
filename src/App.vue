@@ -1,12 +1,13 @@
 <template>
   <main class="app">
     <div class="app__panel">
-     <p>Hello Steeper</p>
+      <Stepper />
     </div>
   </main>
 </template>
 
 <script setup lang="ts">
+import Stepper from './components/Stepper.vue'
 </script>
 
 <style lang="scss" scoped>
